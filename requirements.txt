@@ -1,0 +1,16 @@
+# Developer notes: matheus.bichara@eficienti.com.br to contact me if you have any further questions.
+
+# Azure AI Search SDK
+azure-search-documents>=11.4.0
+azure-core>=1.29.0
+
+# FreshService API
+requests>=2.31.0
+
+# Utilitários
+python-dotenv>=1.0.0
+tqdm>=4.66.0
+
+# Para processar HTML em texto limpo (conversas)
+beautifulsoup4>=4.12.0
+html2text>=2020.1.16

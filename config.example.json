@@ -1,0 +1,35 @@
+{
+  "freshservice": {
+    "api_key": "YOUR_FRESHSERVICE_API_KEY",
+    "domain": "your-domain.freshservice.com",
+    "settings": {
+      "test_mode": false,
+      "max_items_test": 10,
+      "per_page": 100,
+      "max_retries": 3,
+      "retry_delay": 5,
+      "rate_limit_delay": 0.3,
+      "checkpoint_enabled": true,
+      "updated_since": "2025-01-01T00:00:00Z"
+    },
+    "entities_to_extract": {
+      "tickets": true,
+      "problems": true,
+      "changes": true
+    }
+  },
+  "azure_search": {
+    "endpoint": "https://YOUR-RESOURCE.search.windows.net",
+    "api_key": "YOUR_AZURE_SEARCH_API_KEY"
+  },
+  "indices": {
+    "tickets": "your-tickets-index",
+    "problems": "your-problems-index",
+    "changes": "your-changes-index"
+  },
+  "settings": {
+    "data_path": "./data",
+    "batch_size": 100,
+    "enable_semantic_search": true
+  }
+}

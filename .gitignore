@@ -1,0 +1,40 @@
+# Configurações sensíveis
+config.json
+azure_config.json
+freshservice_config.json
+*.env
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs e dados extraídos
+logs/
+*.log
+data/
+prepared_data/
+
+# Checkpoints
+*.checkpoint.json
+.checkpoint.json
+
+# OS
+.DS_Store
+Thumbs.db
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
